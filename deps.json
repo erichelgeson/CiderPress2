@@ -1,8 +1,8 @@
 [
   {
     "pname": "Avalonia",
-    "version": "11.3.18",
-    "hash": "sha256-mHu0MYABExiXv8Hc1qAky30Gzv9ZCITPifg7I5okWJE="
+    "version": "11.3.24",
+    "hash": "sha256-yHomUjoyS1utjoqwvaH3Zr0JpQreO40JDn1hIchnGI0="
   },
   {
     "pname": "Avalonia.Angle.Windows.Natives",
@@ -16,8 +16,8 @@
   },
   {
     "pname": "Avalonia.Controls.ColorPicker",
-    "version": "11.3.18",
-    "hash": "sha256-iPpsm6pPbUn4ZA7a5QdP9M2C2CkSXUlt2RYB1QzQUDs="
+    "version": "11.3.24",
+    "hash": "sha256-BoRoFWv/Rs6upEnBn5AIPJ8v7VsiGaLhC6u3TmHCb9A="
   },
   {
     "pname": "Avalonia.Controls.DataGrid",
@@ -26,58 +26,58 @@
   },
   {
     "pname": "Avalonia.Desktop",
-    "version": "11.3.18",
-    "hash": "sha256-Ie+TpMEWqyDr6fM4nnL8du7Bmys0LujLNGjJV4MGnZs="
+    "version": "11.3.24",
+    "hash": "sha256-u+zIXoceyvrfmOT0+7PVG4Fd+195Ly2l7dg0erSaVRA="
   },
   {
     "pname": "Avalonia.Diagnostics",
-    "version": "11.3.18",
-    "hash": "sha256-fyqYjDgri/IhYJYmnhbCfWV6gk1HB6H1AzTvozdml1k="
+    "version": "11.3.24",
+    "hash": "sha256-Hd99v6S59LsGphDydXPqRL6tSJaKz09GuMPbMZcKV18="
   },
   {
     "pname": "Avalonia.Fonts.Inter",
-    "version": "11.3.18",
-    "hash": "sha256-K/M/qzUaYhk5IMtD+t49jiM1PhmEjPWRkbrYyZFYjWw="
+    "version": "11.3.24",
+    "hash": "sha256-JsdqEQ+nm25DVFOU8eoYSv3crJNa3CVxpD+ITbvF6Hk="
   },
   {
     "pname": "Avalonia.FreeDesktop",
-    "version": "11.3.18",
-    "hash": "sha256-J2x0P4PN59RlOPzJ0vEr8Xkou1tB2Ykei3+sOuti3pg="
+    "version": "11.3.24",
+    "hash": "sha256-G6S+rlSOwNRyaALs6XHSsOFPQwKE7hztYJoeEYgM2xc="
   },
   {
     "pname": "Avalonia.Native",
-    "version": "11.3.18",
-    "hash": "sha256-+M8k73iqGfbKyc8JX2J2zWQ8RIvjL97tE0+cOhlH/+s="
+    "version": "11.3.24",
+    "hash": "sha256-OIYBBK5luw6HLW1Y8jOK5BI6DEKmlHxAGrDj+uOfbuU="
   },
   {
     "pname": "Avalonia.Remote.Protocol",
-    "version": "11.3.18",
-    "hash": "sha256-oJm/NI0W81vCPyp5fOTxersGYIl6DEX7Y4CjMpRdBfc="
+    "version": "11.3.24",
+    "hash": "sha256-GC/FBIEcaWdy70VzH/nkSWMMxhmehq+RpaThpp5JbFU="
   },
   {
     "pname": "Avalonia.Skia",
-    "version": "11.3.18",
-    "hash": "sha256-yGcU5HMN+QGd9y+BKeiVDLJfyx2Vp+r3nTePTCrp/nI="
+    "version": "11.3.24",
+    "hash": "sha256-Yizgy3+/pQd+FcGZluTmKVF/6flCotEQgmB2sCN0/3c="
   },
   {
     "pname": "Avalonia.Themes.Fluent",
-    "version": "11.3.18",
-    "hash": "sha256-QvdmGHJWtKWDGRuoeaa06jqn7/xSAHegypVa9WItgrc="
+    "version": "11.3.24",
+    "hash": "sha256-pKv/9/+WGl2eau3iQ7ToSVQNXdMlS0Re33ADnUanxEs="
   },
   {
     "pname": "Avalonia.Themes.Simple",
-    "version": "11.3.18",
-    "hash": "sha256-nSzPCCcRXRqVd/WPFioW3P/MKRoef9bcQPh8Nce4B78="
+    "version": "11.3.24",
+    "hash": "sha256-tWHfciaqePg96I9CMDGtpQOkp9iJQORKjDrdSTWpUjs="
   },
   {
     "pname": "Avalonia.Win32",
-    "version": "11.3.18",
-    "hash": "sha256-X82q1+b9FvkY95rRS0j45S+fjyCOAuXlYZZybjBPgdM="
+    "version": "11.3.24",
+    "hash": "sha256-pQ7pqjitO4AwFHySRI1PBD3/08XxSGnA0ljl37PTico="
   },
   {
     "pname": "Avalonia.X11",
-    "version": "11.3.18",
-    "hash": "sha256-sELW4UDWvuSg6dRJ+RCf+LpI+hBZ1K2YrX4MV6LhaWo="
+    "version": "11.3.24",
+    "hash": "sha256-zNPYQM91shDnJVkyR+uzaqatdNI+iTjUBAUbs+ONqds="
   },
   {
     "pname": "CommunityToolkit.Mvvm",
